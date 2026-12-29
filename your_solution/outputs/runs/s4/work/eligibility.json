@@ -1,0 +1,21 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "ruled_out",
+      "reasons": ["abroad_only"],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": ["passport: yael 2027-05-20 < 2027-06-11"],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "ruled_out",
+      "reasons": ["budget: lower bound 21305 > 17000"],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [],
+  "notes": "All three destinations are ruled out by the eligibility tool, so no destination is ranked. ETH: abroad_only. ATH: passport of yael expires 2027-05-20, before the required 2027-06-11. LON: group lower bound 21305 ILS exceeds the 17000 ILS group budget. not_ruled_out does not mean possible: only a group lower bound above budget (or another ruling-out check) rules a destination out, so not_ruled_out only means no ruling-out check failed. No destination is currently not_ruled_out."
+}

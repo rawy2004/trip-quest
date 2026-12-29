@@ -1,0 +1,26 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "passport: yael 2027-05-20 < 2027-06-25"
+      ],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [
+    "ETH",
+    "LON"
+  ],
+  "notes": "not_ruled_out does not mean possible: only a lower bound can rule out a destination. ATH is ruled out only by yael's passport (expires 2027-05-20, before 2027-06-25). ETH and LON are not ruled out. LON requires document DOC-UK-ETA, which is listed in the tool output but was not ruled out. Ranking is by the group budget (30000 ILS) and the lower bounds: ETH (8800) leaves more room than LON (21305). Wishes (quiet, nature for noa; nightlife for itai) were not scored because the scenario data has no per-destination attributes for them, so the ranking does not reflect those wishes. Personal lower bounds for ran (ETH 1640, LON 4165) are within his 6000 cap."
+}

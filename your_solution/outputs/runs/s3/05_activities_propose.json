@@ -1,0 +1,33 @@
+{
+ "days": [
+  {"date": "2027-03-21", "items": [
+   {"activity_id": "A-ETH-01", "start": "10:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+   {"activity_id": "A-ETH-06", "start": "13:30", "end": "15:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+   {"activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai"]}
+  ]},
+  {"date": "2027-03-22", "items": [
+   {"activity_id": "A-ETH-02", "start": "08:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+   {"activity_id": "A-ETH-06", "start": "18:30", "end": "20:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+   {"activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai"]}
+  ]},
+  {"date": "2027-03-23", "items": [
+   {"activity_id": "A-ETH-01", "start": "09:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+   {"activity_id": "A-ETH-04", "start": "17:00", "end": "19:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+   {"activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai"]}
+  ]},
+  {"date": "2027-03-24", "items": [
+   {"activity_id": "A-ETH-08", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+   {"activity_id": "A-ETH-06", "start": "12:30", "end": "14:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+   {"activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai"]}
+  ]},
+  {"date": "2027-03-25", "items": [
+   {"activity_id": "A-ETH-06", "start": "12:30", "end": "14:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}
+  ]}
+ ],
+ "tradeoffs": [
+  {"traveler_id": "itai", "issue": "חיי לילה מול הרצון של נועה בשקט", "decision": "בילוי ערב לאיתי לבדו בכל ארבעת הערבים (21/3 עד 24/3)", "reason": "כך איתי מקבל חיי לילה בלי לכפות מקום רועש על נועה."},
+  {"traveler_id": "noa", "issue": "טיול הג'יפים ב-22/3 הוא טבע אבל לא שקט", "decision": "טיול הג'יפים שובץ לכל הקבוצה", "reason": "הוא עונה על הרצון לטבע. לשקט יש שנורקלינג, שייט שקיעה וספא."},
+  {"traveler_id": "dana", "issue": "במצפה התת-ימי יש 40 מדרגות, והמגבלה היא 10", "decision": "המצפה התת-ימי לא שובץ", "reason": "מגבלת המדרגות היא אילוץ קשיח."},
+  {"traveler_id": "itai", "issue": "במסעדות הדגים והבשרים אין אפשרות צמחונית", "decision": "כל הארוחות המשובצות הן במסעדה הצמחונית \"הפרדס\"", "reason": "צמחונות היא אילוץ קשיח, וכך הקבוצה אוכלת יחד. החיסרון הוא חזרה על אותה מסעדה."}
+ ]
+}

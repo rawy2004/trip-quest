@@ -1,0 +1,72 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "תכנון טיול לתרחיש s2: כשירות, לוגיסטיקה, פעילויות ובקרה",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "כשירות: מדורגים ['ETH']",
+  "round": 1,
+  "payload": "runs/s2/02_eligibility_propose.json",
+  "sha256": "9fc418307505febf"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-15",
+  "round": 1,
+  "payload": "runs/s2/03_eligibility_veto.json",
+  "sha256": "9fc418307505febf"
+ },
+ {
+  "step": 4,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "LON נפסל: budget: lower bound 21305 > 17500; personal budget: ran lower bound 4165.0 > 3200",
+  "round": 1,
+  "payload": "runs/s2/04_eligibility_veto.json",
+  "sha256": "9fc418307505febf"
+ },
+ {
+  "step": 5,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "ETH: T-ETH-F1, T-ETH-R2, H-ETH-1",
+  "round": 1,
+  "payload": "runs/s2/05_logistics_propose.json",
+  "sha256": "93fbfa2d9b287acb"
+ },
+ {
+  "step": 6,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "ETH: לוח יומי",
+  "round": 1,
+  "payload": "runs/s2/06_activities_propose.json",
+  "sha256": "727c516fb524b336"
+ },
+ {
+  "step": 7,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: אישור",
+  "round": 1,
+  "payload": "runs/s2/07_auditor_approve.json",
+  "sha256": "63a8d216b5b21bad"
+ },
+ {
+  "step": 8,
+  "agent": "travel_agent",
+  "action": "approve",
+  "summary": "התוכנית לאילת אושרה: המבקר אישר, ובבדיקת הקוד אין כשלים או פערים",
+  "round": 1,
+  "payload": "runs/s2/08_travel_agent_approve.json",
+  "sha256": "a8229ab4aa43aa4a"
+ }
+]

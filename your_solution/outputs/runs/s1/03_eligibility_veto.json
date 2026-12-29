@@ -1,0 +1,26 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "passport: yael 2027-05-20 < 2027-06-11"
+      ],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [
+    "ETH",
+    "LON"
+  ],
+  "notes": "ATH נפסל לפי הדרכון של יעל (פג 2027-05-20, לפני 2027-06-11). ETH ו-LON לא נפסלו. not_ruled_out אינו 'אפשרי': חסם תחתון רק פוסל, ולא מאשר היתכנות. הדירוג מבוסס על חסם תחתון לקבוצה ועל מרווח מהתקציב (38000 ILS): ETH (8800) לפני LON (21305), כי יש בו מרווח תקציבי גדול יותר. התאמה לרצונות (שקט, טבע, חיי לילה) לא נבדקה: קובץ התרחיש אינו מכיל מאפייני יעד, ונתוני היעדים מ-brief.py לא הועברו לכלי הזה. LON דורש מסמך DOC-UK-ETA (נתון מ-eligibility.py)."
+}

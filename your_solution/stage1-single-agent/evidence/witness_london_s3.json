@@ -1,0 +1,82 @@
+{
+ "scenario_id": "s3",
+ "status": "feasible",
+ "destination": "LON",
+ "transport": [
+  {
+   "transport_id": "T-LON-F2",
+   "date": "2027-03-21",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  },
+  {
+   "transport_id": "T-LON-R2",
+   "date": "2027-03-25",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  }
+ ],
+ "lodging": [
+  {
+   "hotel_id": "H-LON-3",
+   "check_in": "2027-03-21",
+   "check_out": "2027-03-25",
+   "rooms": [
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "noa",
+      "dana"
+     ]
+    },
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "room_type": "single",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  }
+ ],
+ "days": [],
+ "documents": [
+  {
+   "doc_id": "DOC-UK-ETA",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  }
+ ],
+ "tradeoffs": [],
+ "budget": {
+  "total": 21305,
+  "by_category": {
+   "transport": 13500,
+   "lodging": 5680,
+   "activities": 0,
+   "documents": 375,
+   "local_transport": 1750
+  }
+ }
+}

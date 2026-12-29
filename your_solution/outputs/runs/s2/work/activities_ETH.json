@@ -1,0 +1,19 @@
+{"days":[
+{"date":"2027-03-11","items":[
+{"activity_id":"A-ETH-06","start":"12:30","end":"14:00","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-ETH-07","start":"20:30","end":"23:30","traveler_ids":["itai"]}]},
+{"date":"2027-03-12","items":[
+{"activity_id":"A-ETH-04","start":"17:00","end":"19:00","traveler_ids":["noa","dana","itai","ran","yael"]}]},
+{"date":"2027-03-13","items":[
+{"activity_id":"A-ETH-01","start":"10:00","end":"13:00","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-ETH-10","start":"21:00","end":"23:30","traveler_ids":["itai"]}]},
+{"date":"2027-03-14","items":[
+{"activity_id":"A-ETH-08","start":"11:00","end":"13:00","traveler_ids":["noa","dana","itai","ran","yael"]}]},
+{"date":"2027-03-15","items":[]}
+],
+"tradeoffs":[
+{"traveler_id":"noa","issue":"יום החזרה 2027-03-15 ריק","decision":"לא שובצו פעילויות","reason":"משאירים זמן חופשי ורגוע לפני היציאה מהמלון, עד 16:00."},
+{"traveler_id":"itai","issue":"רצון לחיי לילה","decision":"בר ומועדון ב-2027-03-11 וברים בטיילת ב-2027-03-13, לאיתי בלבד","reason":"שני ערבי בילוי נותנים מענה לרצון בלי לחייב את שאר הקבוצה בעלות או ברעש."},
+{"traveler_id":"noa","issue":"רצון לטבע ושקט","decision":"שנורקלינג בשמורה, שייט שקיעה וספא. טיול הג'יפים לא שובץ","reason":"הפעילויות האלה מסומנות כשקטות, והשנורקלינג עונה על רצון הטבע. טיול הג'יפים אינו שקט."},
+{"traveler_id":"dana","issue":"מגבלה של 10 מדרגות","decision":"המצפה התת-ימי לא שובץ","reason":"יש בו 40 מדרגות."}
+]}

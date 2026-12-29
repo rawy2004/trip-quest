@@ -1,0 +1,42 @@
+{
+ "hard_failures": [],
+ "gaps": [
+  "noa has nothing on 2027-03-22",
+  "dana has nothing on 2027-03-22",
+  "itai has nothing on 2027-03-22",
+  "ran has nothing on 2027-03-22",
+  "yael has nothing on 2027-03-22",
+  "noa has nothing on 2027-03-23",
+  "dana has nothing on 2027-03-23",
+  "itai has nothing on 2027-03-23",
+  "ran has nothing on 2027-03-23",
+  "yael has nothing on 2027-03-23",
+  "noa has nothing on 2027-03-24",
+  "dana has nothing on 2027-03-24",
+  "itai has nothing on 2027-03-24",
+  "ran has nothing on 2027-03-24",
+  "yael has nothing on 2027-03-24"
+ ],
+ "computed": {
+  "total": 21305,
+  "by_category": {
+   "transport": 13500,
+   "lodging": 5680,
+   "activities": 0,
+   "documents": 375,
+   "local_transport": 1750
+  },
+  "per_traveler": {
+   "noa": 4165,
+   "dana": 4165,
+   "itai": 4645,
+   "ran": 4165,
+   "yael": 4165
+  }
+ },
+ "wish_warnings": [
+  "wish: נועה ביקשה טבע ואין לה פעילות טבע. אם זה מכוון, כתבו את זה ב-tradeoffs",
+  "wish: איתי ביקש חיי לילה ואין לו פעילות כזאת. אם זה מכוון, כתבו את זה ב-tradeoffs",
+  "wish: נועה ביקשה שקט, ו-H-LON-3 לא שקט. אם זה מכוון, כתבו את זה ב-tradeoffs"
+ ]
+}

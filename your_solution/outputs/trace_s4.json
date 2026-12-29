@@ -1,0 +1,135 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "תכנון טיול לתרחיש s4: כשירות, לוגיסטיקה, פעילויות ובקרה",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "כשירות: מדורגים אין יעד שלא נפסל",
+  "round": 1,
+  "payload": "runs/s4/02_eligibility_propose.json",
+  "sha256": "b6380dd35a77ba37"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ETH נפסל: abroad_only",
+  "round": 1,
+  "payload": "runs/s4/03_eligibility_veto.json",
+  "sha256": "b6380dd35a77ba37"
+ },
+ {
+  "step": 4,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-11",
+  "round": 1,
+  "payload": "runs/s4/04_eligibility_veto.json",
+  "sha256": "b6380dd35a77ba37"
+ },
+ {
+  "step": 5,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "LON נפסל: budget: lower bound 21305 > 17000",
+  "round": 1,
+  "payload": "runs/s4/05_eligibility_veto.json",
+  "sha256": "b6380dd35a77ba37"
+ },
+ {
+  "step": 6,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "ATH: T-ATH-F1, T-ATH-R2, H-ATH-2",
+  "round": 1,
+  "payload": "runs/s4/06_logistics_propose.json",
+  "sha256": "4da0651919068682"
+ },
+ {
+  "step": 7,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "ETH: T-ETH-F1, T-ETH-R2, H-ETH-1",
+  "round": 1,
+  "payload": "runs/s4/07_logistics_propose.json",
+  "sha256": "09bb680173358e04"
+ },
+ {
+  "step": 8,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "ATH: לוח יומי",
+  "round": 1,
+  "payload": "runs/s4/08_activities_propose.json",
+  "sha256": "02684a2595e40c02"
+ },
+ {
+  "step": 9,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "ETH: לוח יומי",
+  "round": 1,
+  "payload": "runs/s4/09_activities_propose.json",
+  "sha256": "75abfa3027849029"
+ },
+ {
+  "step": 10,
+  "agent": "auditor",
+  "action": "veto",
+  "summary": "ATH: זה המלון היחיד באתונה בנתונים — לא נכון. בנתונים יש שלושה מלונות באתונה: H-ATH-1 (28 מדרגות), H-ATH-2 (3 מדרגות) ו-H-ATH-3 (12 מדרגות). H-ATH-2 הוא היחיד שעומד במגבלת 10 המדרגות של דנה, וה-brief של הלוגיסטיקה מסנן את האחרים.",
+  "round": 1,
+  "payload": "runs/s4/10_auditor_veto.json",
+  "sha256": "b757e56108bb82ba"
+ },
+ {
+  "step": 11,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: אישור",
+  "round": 1,
+  "payload": "runs/s4/11_auditor_approve.json",
+  "sha256": "4e2d920f7de62988"
+ },
+ {
+  "step": 12,
+  "agent": "logistics",
+  "action": "revise",
+  "summary": "ATH: תוקן הנימוק על המלון, ונוסף ויתור על תלות בחידוש הדרכון של יעל",
+  "round": 2,
+  "payload": "runs/s4/12_logistics_revise.json",
+  "sha256": "a858721758fc65b5"
+ },
+ {
+  "step": 13,
+  "agent": "activities",
+  "action": "revise",
+  "summary": "ATH: הלוח נבדק מחדש מול הלוגיסטיקה המתוקנת, וחודדו הנימוקים",
+  "round": 2,
+  "payload": "runs/s4/13_activities_revise.json",
+  "sha256": "360b0d76b408a03e"
+ },
+ {
+  "step": 14,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ATH: אישור",
+  "round": 2,
+  "payload": "runs/s4/14_auditor_approve.json",
+  "sha256": "79d167b56ffca6a3"
+ },
+ {
+  "step": 15,
+  "agent": "travel_agent",
+  "action": "escalate",
+  "summary": "אין תוכנית שעומדת בכל האילוצים; שאלה לנועה עם שתי חלופות (ATH, ETH)",
+  "round": 2,
+  "payload": "runs/s4/15_travel_agent_escalate.json",
+  "sha256": "3449e1d372b63318"
+ }
+]
