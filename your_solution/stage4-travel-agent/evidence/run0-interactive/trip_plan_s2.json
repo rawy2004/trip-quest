@@ -1,0 +1,206 @@
+{
+ "scenario_id": "s2",
+ "status": "feasible",
+ "destination": "ETH",
+ "transport": [
+  {
+   "transport_id": "T-ETH-F1",
+   "date": "2027-03-11",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  },
+  {
+   "transport_id": "T-ETH-R2",
+   "date": "2027-03-15",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  }
+ ],
+ "lodging": [
+  {
+   "hotel_id": "H-ETH-1",
+   "check_in": "2027-03-11",
+   "check_out": "2027-03-15",
+   "rooms": [
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "noa",
+      "dana"
+     ]
+    },
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "room_type": "single",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  }
+ ],
+ "days": [
+  {
+   "date": "2027-03-12",
+   "items": [
+    {
+     "activity_id": "A-ETH-08",
+     "start": "10:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "ran",
+      "yael",
+      "itai"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-06",
+     "start": "12:30",
+     "end": "14:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-07",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "items": [
+    {
+     "activity_id": "A-ETH-01",
+     "start": "10:00",
+     "end": "13:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-10",
+     "start": "21:00",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "items": [
+    {
+     "activity_id": "A-ETH-01",
+     "start": "09:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-06",
+     "start": "12:30",
+     "end": "14:00",
+     "traveler_ids": [
+      "itai"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-04",
+     "start": "17:00",
+     "end": "19:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-07",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  }
+ ],
+ "documents": [],
+ "tradeoffs": [
+  {
+   "traveler_id": "itai",
+   "issue": "רצון לחיי לילה, והמלון השקט רחוק מהטיילת",
+   "decision": "מלון \"ים סוף\" (H-ETH-1), בחדר יחיד",
+   "reason": "העדפה לשקט (נועה); חדר יחיד מאפשר לחזור מאוחר בלי להפריע. חיי לילה צריכים להגיע מהפעילויות. חלקו בלינה 2400 ש\"ח לעומת 1800 בחצי זוגי."
+  },
+  {
+   "traveler_id": "ran",
+   "issue": "תקרה אישית 3200",
+   "decision": "חדר זוגי עם יעל",
+   "reason": "טיסות ולינה 2360 ש\"ח, נשארים 840 לפעילויות. במלון \"הטיילת\" היה חוסך 400 אך מוותר על שקט."
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "רצון לטבע ושקט",
+   "decision": "שנורקלינג (13.3 לכולם, 14.3 לנועה), ספא ושייט שקיעה; טיול הג'יפים לא נכלל",
+   "reason": "הג'יפים טבע אך לא שקטים"
+  },
+  {
+   "traveler_id": "itai",
+   "issue": "חיי לילה",
+   "decision": "בילוי ב-12, 13, 14 במרץ, לאיתי בלבד",
+   "reason": "המלון שקט ושאר הקבוצה לא ביקשה חיי לילה; אין פעילות בערב ההגעה"
+  },
+  {
+   "traveler_id": "ran",
+   "issue": "תקרה אישית 3200",
+   "decision": "נבחרו פעילויות זולות יחסית",
+   "reason": "נשארו 840 ש\"ח אחרי טיסות ולינה"
+  }
+ ],
+ "budget": {
+  "total": 15200,
+  "by_category": {
+   "transport": 2800,
+   "lodging": 9600,
+   "activities": 2800,
+   "documents": 0,
+   "local_transport": 0
+  }
+ }
+}

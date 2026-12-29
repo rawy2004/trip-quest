@@ -1,0 +1,13 @@
+{
+ "destination": "ATH",
+ "violated_constraints": [
+  "חו\"ל ודרכון: אתונה נפסלת כי הדרכון של יעל תקף עד 2027-05-20, ונדרש תוקף עד 2027-06-11 לפחות",
+  "חו\"ל ותקציב: לונדון נפסלת כי החסם התחתון של העלות הוא 21,305 ש\"ח, מעל התקציב של 17,000 ש\"ח",
+  "חו\"ל: אילת נמצאת בישראל ולכן לא עומדת בדרישת ההנהלה"
+ ],
+ "question_for_human": "מה עדיף: לחדש את הדרכון של יעל לפני ההזמנה ולטוס לאתונה (16,560 ש\"ח), או לבקש מההנהלה לאשר את אילת (16,245 ש\"ח)?",
+ "alternatives": [
+  {"plan": "your_solution/outputs/runs/s4/work/plan_ATH_r2.json", "relaxes": ["passport"]},
+  {"plan": "your_solution/outputs/runs/s4/work/plan_ETH_r2.json", "relaxes": ["abroad_only"]}
+ ]
+}

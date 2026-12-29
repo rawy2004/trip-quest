@@ -1,0 +1,10 @@
+{
+ "problems": [
+  "schema: tradeoffs[1] must be an object with issue, decision, reason",
+  "schema: tradeoffs[2] must be an object with issue, decision, reason",
+  "schema: tradeoffs[3] must be an object with issue, decision, reason",
+  "schema: tradeoffs[4] must be an object with issue, decision, reason",
+  "travel day 2027-03-07 is empty and no tradeoff names it (YYYY-MM-DD)",
+  "travel day 2027-03-11 is empty and no tradeoff names it (YYYY-MM-DD)"
+ ]
+}

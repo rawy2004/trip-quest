@@ -1,0 +1,75 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "פתיחת תרחיש s2 וחלוקה לסוכנים",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "בדיקת כשירות ליעדים",
+  "round": 1,
+  "payload": "runs/s2/02_eligibility_propose.json",
+  "sha256": "428327a1973cf6f6"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-15",
+  "round": 1
+ },
+ {
+  "step": 4,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "LON נפסל: budget: lower bound 21305 > 17500; personal budget: ran lower bound 4165.0 > 3200",
+  "round": 1
+ },
+ {
+  "step": 5,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "ETH: T-ETH-F1, T-ETH-R2, H-ETH-1",
+  "round": 1,
+  "payload": "runs/s2/05_logistics_propose.json",
+  "sha256": "2802fff94c442483"
+ },
+ {
+  "step": 6,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "ETH: 9 פעילויות",
+  "round": 1,
+  "payload": "runs/s2/06_activities_propose.json",
+  "sha256": "6ffc50de5cd8ddc9"
+ },
+ {
+  "step": 7,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: אושר, 2 אזהרות",
+  "round": 1,
+  "payload": "runs/s2/07_auditor_approve.json",
+  "sha256": "5eec148b4ea680c8"
+ },
+ {
+  "step": 8,
+  "agent": "travel_agent",
+  "action": "approve",
+  "summary": "התוכנית מוכנה",
+  "round": 1
+ },
+ {
+  "step": 9,
+  "agent": "travel_agent",
+  "action": "veto",
+  "summary": "בדיקה מחודשת אחרי האישור: travel day 2027-03-11 is empty and no tradeoff names it (YYYY-MM-DD) | travel day 2027-03-15 is empty and no tradeoff names it (YYYY-MM-DD)",
+  "round": 2,
+  "payload": "runs/s2/09_travel_agent_veto.json",
+  "sha256": "25a7649b61ede6f2"
+ }
+]

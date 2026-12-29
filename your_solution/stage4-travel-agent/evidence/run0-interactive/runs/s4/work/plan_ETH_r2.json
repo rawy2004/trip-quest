@@ -1,0 +1,206 @@
+{
+ "scenario_id": "s4",
+ "status": "feasible",
+ "destination": "ETH",
+ "transport": [
+  {
+   "transport_id": "T-ETH-F1",
+   "date": "2027-03-07",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  },
+  {
+   "transport_id": "T-ETH-R2",
+   "date": "2027-03-11",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  }
+ ],
+ "lodging": [
+  {
+   "hotel_id": "H-ETH-1",
+   "check_in": "2027-03-07",
+   "check_out": "2027-03-11",
+   "rooms": [
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "dana",
+      "noa"
+     ]
+    },
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "room_type": "single",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  }
+ ],
+ "days": [
+  {
+   "date": "2027-03-07",
+   "items": [
+    {
+     "activity_id": "A-ETH-04",
+     "start": "17:00",
+     "end": "19:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-08",
+   "items": [
+    {
+     "activity_id": "A-ETH-01",
+     "start": "09:30",
+     "end": "12:30",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "items": [
+    {
+     "activity_id": "A-ETH-02",
+     "start": "08:00",
+     "end": "13:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-10",
+     "start": "21:00",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "items": [
+    {
+     "activity_id": "A-ETH-08",
+     "start": "11:00",
+     "end": "13:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-07",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-11",
+   "items": [
+    {
+     "activity_id": "A-ETH-06",
+     "start": "12:00",
+     "end": "13:30",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  }
+ ],
+ "documents": [],
+ "tradeoffs": [
+  {
+   "traveler_id": "itai",
+   "issue": "חיי לילה: מלון \"ים סוף\" רחוק מהטיילת",
+   "decision": "נבחר המלון השקט H-ETH-1",
+   "reason": "עונה על רצון השקט של נועה ונכנס בתקציב; H-ETH-2 היה זול ב-2000 שקל אך רועש. את חיי הלילה אפשר לשלב בפעילויות"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "טיול הג'יפים אינו שקט",
+   "decision": "נכלל כפעילות טבע; השקט מקבל מענה בשנורקלינג, בשייט ובספא",
+   "reason": "אפשר לוותר עליו אם השקט חשוב לנועה יותר"
+  },
+  {
+   "traveler_id": "itai",
+   "issue": "המלון רחוק מהטיילת, ואין חיי לילה בימים 2027-03-07, 2027-03-08 ו-2027-03-11",
+   "decision": "שני ערבי בילוי: 2027-03-09 ו-2027-03-10",
+   "reason": "ביום ההגעה אחרי טיסה מוקדמת נשאר ערב רגוע, 2027-03-08 נשאר ערב מנוחה, וביום החזרה הטיסה ב-19:30"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "אילת אינה חו\"ל, ודרישת ההנהלה abroad_only לא מתקיימת",
+   "decision": "בחלופה זו משוחרר האילוץ abroad_only בלבד",
+   "reason": "זו חלופה בארץ שדורשת אישור ההנהלה"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "ימי ההגעה והחזרה קלים, עם פעילות אחת בכל יום",
+   "decision": "שייט שקיעה ב-2027-03-07 וארוחה צמחונית ב-2027-03-11",
+   "reason": "התאמה לשעות הטיסות, בלי לחזור על פעילות ובלי להוסיף עלות"
+  }
+ ],
+ "budget": {
+  "total": 16245,
+  "by_category": {
+   "transport": 2800,
+   "lodging": 9600,
+   "activities": 3845,
+   "documents": 0,
+   "local_transport": 0
+  }
+ }
+}

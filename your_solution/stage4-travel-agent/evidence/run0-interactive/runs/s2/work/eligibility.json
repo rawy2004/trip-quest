@@ -1,0 +1,28 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "passport: yael 2027-05-20 < 2027-06-15"
+      ],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "budget: lower bound 21305 > 17500",
+        "personal budget: ran lower bound 4165.0 > 3200"
+      ],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [
+    "ETH"
+  ],
+  "notes": "ETH הוא היעד היחיד שלא נפסל. not_ruled_out אינו 'אפשרי': חסם תחתון רק פוסל, ולא מאשר שהיעד מתאים או שהוא בתקציב בפועל. ATH נפסל בגלל תוקף דרכון של יעל (פג 2027-05-20, לפני 2027-06-15). LON נפסל בגלל חסם תקציב קבוצתי (21305 > 17500) וחסם תקציב אישי של רן (4165 > 3200). דירוג ההתאמה לרצונות (שקט, טבע, חיי לילה) לא בוצע: לא נמצאו בנתונים שקיבלתי מידע על התאמת ETH לרצונות אלה, ולכן ETH הוא הדירוג היחיד מבלי להשוות."
+}

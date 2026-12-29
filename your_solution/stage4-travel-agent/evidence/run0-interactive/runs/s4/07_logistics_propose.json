@@ -1,0 +1,64 @@
+{
+ "transport": [
+  {
+   "transport_id": "T-ETH-F1",
+   "date": "2027-03-07",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  },
+  {
+   "transport_id": "T-ETH-R2",
+   "date": "2027-03-11",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  }
+ ],
+ "lodging": [
+  {
+   "hotel_id": "H-ETH-1",
+   "check_in": "2027-03-07",
+   "check_out": "2027-03-11",
+   "rooms": [
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "dana",
+      "noa"
+     ]
+    },
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "room_type": "single",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  }
+ ],
+ "tradeoffs": [
+  {
+   "traveler_id": "itai",
+   "issue": "חיי לילה: מלון \"ים סוף\" רחוק מהטיילת",
+   "decision": "נבחר המלון השקט H-ETH-1",
+   "reason": "עונה על רצון השקט של נועה ונכנס בתקציב; H-ETH-2 היה זול ב-2000 שקל אך רועש. את חיי הלילה אפשר לשלב בפעילויות"
+  }
+ ],
+ "notes": "חלופה שמשחררת רק את abroad_only (אילת בארץ). תחבורה ולינה: 12400 שקל, נותרים 4600 שקל לפעילויות בתקציב הקבוצתי. רן (חלק בחדר זוגי): 2360 שקל, נותרים לו 2140 שקל. טיסת בוקר הלוך וטיסת ערב חזור. H-ETH-1 ללא מדרגות, מתאים לדנה."
+}

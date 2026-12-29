@@ -1,0 +1,68 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "פתיחת תרחיש s1 וחלוקה לסוכנים",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "בדיקת כשירות ליעדים",
+  "round": 1,
+  "payload": "runs/s1/02_eligibility_propose.json",
+  "sha256": "4b1279d85b40e22e"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-11",
+  "round": 1
+ },
+ {
+  "step": 4,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "ETH: T-ETH-F1, T-ETH-R2, H-ETH-1",
+  "round": 1,
+  "payload": "runs/s1/04_logistics_propose.json",
+  "sha256": "facc58f706a02cca"
+ },
+ {
+  "step": 5,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "ETH: 12 פעילויות",
+  "round": 1,
+  "payload": "runs/s1/05_activities_propose.json",
+  "sha256": "050782a93ed8e06d"
+ },
+ {
+  "step": 6,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: אושר, 2 אזהרות",
+  "round": 1,
+  "payload": "runs/s1/06_auditor_approve.json",
+  "sha256": "69b4ec1f0e148892"
+ },
+ {
+  "step": 7,
+  "agent": "travel_agent",
+  "action": "approve",
+  "summary": "התוכנית מוכנה",
+  "round": 1
+ },
+ {
+  "step": 8,
+  "agent": "travel_agent",
+  "action": "veto",
+  "summary": "בדיקה מחודשת אחרי האישור: schema: tradeoffs[1] must be an object with issue, decision, reason | schema: tradeoffs[2] must be an object with issue, decision, reason | schema: tradeoffs[3] must be an object with issue, decision, reason | schema: tradeoffs[4] must be an object with issue, decision, reason | travel day 2027-03-07 is empty and no tradeoff names it (YYYY-MM-DD) | travel day 2027-03-11 is empty and no tradeoff names it (YYYY-MM-DD)",
+  "round": 2,
+  "payload": "runs/s1/08_travel_agent_veto.json",
+  "sha256": "b8d9e6b4ad02a4cf"
+ }
+]

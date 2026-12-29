@@ -1,0 +1,64 @@
+{
+ "transport": [
+  {
+   "transport_id": "T-ETH-F1",
+   "date": "2027-03-07",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  },
+  {
+   "transport_id": "T-ETH-R2",
+   "date": "2027-03-11",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  }
+ ],
+ "lodging": [
+  {
+   "hotel_id": "H-ETH-1",
+   "check_in": "2027-03-07",
+   "check_out": "2027-03-11",
+   "rooms": [
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "noa",
+      "yael"
+     ]
+    },
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "itai",
+      "ran"
+     ]
+    },
+    {
+     "room_type": "single",
+     "traveler_ids": [
+      "dana"
+     ]
+    }
+   ]
+  }
+ ],
+ "tradeoffs": [
+  {
+   "traveler_id": "itai",
+   "issue": "רצון לחיי לילה מול מלון שקט הרחוק מהטיילת",
+   "decision": "נבחר מלון ים סוף (H-ETH-1)",
+   "reason": "עונה על רצון השקט של נועה ו-0 מדרגות לדנה; מלון הטיילת היה חוסך 2000 ש\"ח אך רועש בערבים. אפשר לשלב בילוי ערב בטיילת."
+  }
+ ],
+ "notes": "תחבורה ולינה: 12400 ש\"ח (560 לטיסות לאדם, 9600 ללינה ב-4 לילות); נותרו 25600 ש\"ח מהתקציב הקבוצתי. חלקו של רן: 2360 ש\"ח מתוך 8000, נותרו 5640."
+}

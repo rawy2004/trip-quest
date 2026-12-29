@@ -1,0 +1,133 @@
+{
+ "days": [
+  {
+   "date": "2027-03-22",
+   "items": [
+    {
+     "activity_id": "A-ETH-01",
+     "start": "09:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-06",
+     "start": "18:30",
+     "end": "20:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-10",
+     "start": "21:00",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "items": [
+    {
+     "activity_id": "A-ETH-08",
+     "start": "10:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-04",
+     "start": "17:00",
+     "end": "19:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-07",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-24",
+   "items": [
+    {
+     "activity_id": "A-ETH-01",
+     "start": "09:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-06",
+     "start": "19:00",
+     "end": "20:30",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  }
+ ],
+ "tradeoffs": [
+  {
+   "traveler_id": "noa",
+   "issue": "טבע ושקט",
+   "decision": "שנורקלינג פעמיים (A-ETH-01), ללא טיול ג'יפים",
+   "reason": "A-ETH-02 אינו שקט"
+  },
+  {
+   "traveler_id": "itai",
+   "issue": "חיי לילה",
+   "decision": "שני ערבים (22, 23 במרץ); ב-21 וב-24 אין",
+   "reason": "מלון שקט ורחוק מהטיילת; ערב לפני יום החזרה נשאר רגוע"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "יום הגעה 2027-03-21 ללא פעילויות",
+   "decision": "לא שובצו פעילויות לקבוצה",
+   "reason": "בחרנו להשאיר את יום ההגעה פנוי לטיסה, להעברה ולהתארגנות במלון"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "יום חזרה 2027-03-25 ללא פעילויות",
+   "decision": "לא שובצו פעילויות לקבוצה",
+   "reason": "בחרנו יום רגוע ללא לוח זמנים; יש לצאת מהמלון עד 16:00 לקראת טיסת החזרה"
+  }
+ ]
+}

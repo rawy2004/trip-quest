@@ -1,0 +1,26 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "passport: yael 2027-05-20 < 2027-06-25"
+      ],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [
+    "ETH",
+    "LON"
+  ],
+  "notes": "ranked לפי התאמה לרצונות ולתקציב, על בסיס הנתונים בלבד: ETH קרוב יותר לרצונות נועה (שקט, טבע) וחסם התחתון נמוך יותר (8800 מול 21305 מתוך 30000). LON מתאים לרצון חיי הלילה של איתי אבל רחוק מרצונות השקט והטבע ומשאיר פחות מרווח תקציבי. not_ruled_out אינו אפשרי: חסם תחתון רק פוסל, ולא מאשר שהיעד נמצא בתקציב. LON מחייב מסמך DOC-UK-ETA. ATH נפסל בגלל תוקף הדרכון של יעל (2027-05-20 לפני 2027-06-25)."
+}

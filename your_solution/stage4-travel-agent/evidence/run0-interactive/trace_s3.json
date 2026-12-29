@@ -1,0 +1,68 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "פתיחת תרחיש s3 וחלוקה לסוכנים",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "בדיקת כשירות ליעדים",
+  "round": 1,
+  "payload": "runs/s3/02_eligibility_propose.json",
+  "sha256": "efd1870fa4e01ebd"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-25",
+  "round": 1
+ },
+ {
+  "step": 4,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "ETH: T-ETH-F1, T-ETH-R2, H-ETH-1",
+  "round": 1,
+  "payload": "runs/s3/04_logistics_propose.json",
+  "sha256": "1c3ee140b373b582"
+ },
+ {
+  "step": 5,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "ETH: 8 פעילויות",
+  "round": 1,
+  "payload": "runs/s3/05_activities_propose.json",
+  "sha256": "853fa04f0f53a35e"
+ },
+ {
+  "step": 6,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: אושר, 1 אזהרות",
+  "round": 1,
+  "payload": "runs/s3/06_auditor_approve.json",
+  "sha256": "815281680e26da34"
+ },
+ {
+  "step": 7,
+  "agent": "travel_agent",
+  "action": "approve",
+  "summary": "התוכנית מוכנה",
+  "round": 1
+ },
+ {
+  "step": 8,
+  "agent": "travel_agent",
+  "action": "veto",
+  "summary": "בדיקה מחודשת אחרי האישור: travel day 2027-03-21 is empty and no tradeoff names it (YYYY-MM-DD) | travel day 2027-03-25 is empty and no tradeoff names it (YYYY-MM-DD)",
+  "round": 2,
+  "payload": "runs/s3/08_travel_agent_veto.json",
+  "sha256": "c0877ce6db35dd12"
+ }
+]

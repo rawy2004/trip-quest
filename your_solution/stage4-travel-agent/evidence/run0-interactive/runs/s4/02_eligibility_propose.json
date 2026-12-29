@@ -1,0 +1,27 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "abroad_only"
+      ],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "passport: yael 2027-05-20 < 2027-06-11"
+      ],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "budget: lower bound 21305 > 17000"
+      ],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [],
+  "notes": "כל שלושת היעדים (ETH, ATH, LON) נפסלו, ולכן אין יעד שלא נפסל לדירוג. הפסילות הועתקו מהכלי eligibility.py כמו שהן. ETH נפסל רק בגלל abroad_only; החסם התחתון שלו (8800) נמוך מהתקציב, כך שהפסילה נובעת רק מהכלל הזה. ATH נפסל בגלל דרכונה של יעל (פג ב-2027-05-20, לפני 2027-06-11). LON נפסל בגלל תקציב: חסם תחתון 21305 מעל 17000. not_ruled_out אינו אומר שהיעד אפשרי: חסם תחתון רק פוסל, ולא מאשר מחיר או זמינות."
+}

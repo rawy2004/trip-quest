@@ -1,0 +1,70 @@
+{
+ "transport": [
+  {
+   "transport_id": "T-ETH-F1",
+   "date": "2027-03-21",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  },
+  {
+   "transport_id": "T-ETH-R2",
+   "date": "2027-03-25",
+   "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+   ]
+  }
+ ],
+ "lodging": [
+  {
+   "hotel_id": "H-ETH-1",
+   "check_in": "2027-03-21",
+   "check_out": "2027-03-25",
+   "rooms": [
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "dana",
+      "yael"
+     ]
+    },
+    {
+     "room_type": "double",
+     "traveler_ids": [
+      "ran",
+      "itai"
+     ]
+    },
+    {
+     "room_type": "single",
+     "traveler_ids": [
+      "noa"
+     ]
+    }
+   ]
+  }
+ ],
+ "tradeoffs": [
+  {
+   "traveler_id": "itai",
+   "issue": "רצון לחיי לילה",
+   "decision": "מלון שקט H-ETH-1, רחוק מהטיילת",
+   "reason": "רצון השקט של נועה; H-ETH-2 רועש. התוספת לעומת H-ETH-2 באותו הרכב חדרים: 2000 ש\"ח"
+  },
+  {
+   "traveler_id": "ran",
+   "issue": "תקציב אישי 6000",
+   "decision": "חדר זוגי עם איתי",
+   "reason": "טיסות ולינה: 2360 ש\"ח, נותרים 3640 ש\"ח לפעילויות"
+  }
+ ],
+ "notes": "תחבורה 2800 ש\"ח, לינה 9600 ש\"ח, סה\"כ 12400 ש\"ח; נותרים 17600 ש\"ח מהתקציב הקבוצתי. H-ETH-1 ללא מדרגות (מתאים לדנה). זמני העברה: 30 דקות; בחזרה יש להגיע לשדה עד 180 דקות לפני 19:30, כלומר לצאת מהמלון עד 16:00."
+}

@@ -1,0 +1,127 @@
+{
+ "days": [
+  {
+   "date": "2027-03-07",
+   "items": []
+  },
+  {
+   "date": "2027-03-08",
+   "items": [
+    {
+     "activity_id": "A-ATH-04",
+     "start": "10:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ATH-08",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "items": [
+    {
+     "activity_id": "A-ATH-02",
+     "start": "10:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ATH-10",
+     "start": "18:30",
+     "end": "20:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ATH-08",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "items": [
+    {
+     "activity_id": "A-ATH-09",
+     "start": "10:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-11",
+   "items": []
+  }
+ ],
+ "tradeoffs": [
+  {
+   "traveler_id": "noa",
+   "issue": "רוצה טבע ושקט",
+   "decision": "הר ליקבטוס, מוזיאון האקרופוליס וחמאם; לא משתתפת בברים",
+   "reason": "ליקבטוס הוא אתר הטבע השקט היחיד; סאוניון אינו שקט ומעל מגבלת המדרגות של דנה"
+  },
+  {
+   "traveler_id": "itai",
+   "issue": "רוצה חיי לילה",
+   "decision": "ברים בגזי בשני ערבים, עם רן ויעל",
+   "reason": "ברים בגזי היא פעילות חיי הלילה היחידה באתונה"
+  },
+  {
+   "traveler_id": "dana",
+   "issue": "עד 10 מדרגות",
+   "decision": "לא שובצו האקרופוליס, הסיור בפלאקה וסאוניון",
+   "reason": "220, 14 ו-34 מדרגות"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "יום החזרה ריק",
+   "decision": "לא שובצה פעילות ב-2027-03-11",
+   "reason": "יום נסיעה; אין חובת פעילות"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "ביום ההגעה לא שובצה פעילות",
+   "decision": "ללא ארוחה משותפת בטברנה ב-2027-03-07",
+   "reason": "היא הייתה חורגת מהתקציב הקבוצתי של 17000"
+  }
+ ]
+}
