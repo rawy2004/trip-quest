@@ -1,0 +1,15 @@
+{
+ "verdict": "veto",
+ "target": null,
+ "problems": [
+  {
+   "field": "plan file",
+   "quote": "your_solution/outputs/runs/s1/work/plan_ETH.json",
+   "why": "The plan file does not exist, so nothing was audited. check.py fails with FileNotFoundError. This is not a finding about logistics or activities.",
+   "fix": "Produce plan_ETH.json (or give the correct path) and run the audit again."
+  }
+ ],
+ "warnings": [
+  "tmp_plan_ETH.json exists in the same folder but was not audited, because it is not the file named in the task."
+ ]
+}

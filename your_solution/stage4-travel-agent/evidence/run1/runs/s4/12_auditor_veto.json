@@ -1,0 +1,15 @@
+{
+  "verdict": "veto",
+  "target": null,
+  "problems": [
+    {
+      "field": "input",
+      "quote": "your_solution/outputs/runs/s4/work/plan_ETH.json",
+      "why": "The plan file does not exist, so no plan was audited. This veto is not a finding against logistics or activities.",
+      "fix": "Produce plan_ETH.json (or confirm which file to audit) and run the audit again."
+    }
+  ],
+  "warnings": [
+    "tmp_plan_ETH.json is in the same folder. It was not audited as the plan. check.py with abroad_only relaxed returned no hard_failures, gaps or wish_warnings for it, but the claims in its tradeoffs were not verified."
+  ]
+}

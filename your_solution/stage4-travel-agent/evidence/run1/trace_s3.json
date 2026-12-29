@@ -1,0 +1,63 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "תכנון תרחיש s3: כשירות, לוגיסטיקה, פעילויות, ביקורת",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "דירוג יעדים: ETH, LON",
+  "round": 1,
+  "payload": "runs/s3/02_eligibility_propose.json",
+  "sha256": "e748243263534bc0"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-25",
+  "round": 1,
+  "payload": "runs/s3/03_eligibility_veto.json",
+  "sha256": "e748243263534bc0"
+ },
+ {
+  "step": 4,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "תחבורה, מלון וחדרים ל-ETH",
+  "round": 1,
+  "payload": "runs/s3/04_logistics_propose.json",
+  "sha256": "e8e809b48ebc811f"
+ },
+ {
+  "step": 5,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "לוח יומי ל-ETH",
+  "round": 1,
+  "payload": "runs/s3/05_activities_propose.json",
+  "sha256": "6ffbedaa05879eb2"
+ },
+ {
+  "step": 6,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: התוכנית אושרה בביקורת",
+  "round": 1,
+  "payload": "runs/s3/06_auditor_approve.json",
+  "sha256": "3a1bd14e983825e3"
+ },
+ {
+  "step": 7,
+  "agent": "travel_agent",
+  "action": "approve",
+  "summary": "תוכנית סופית ל-ETH",
+  "round": 1,
+  "payload": "runs/s3/07_travel_agent_approve.json",
+  "sha256": "8623d308d7562e1f"
+ }
+]

@@ -1,0 +1,129 @@
+{
+ "days": [
+  {
+   "date": "2027-03-11",
+   "items": [
+    {
+     "activity_id": "A-ETH-04",
+     "start": "17:00",
+     "end": "19:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-07",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "items": [
+    {
+     "activity_id": "A-ETH-02",
+     "start": "08:00",
+     "end": "13:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-10",
+     "start": "21:00",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "items": [
+    {
+     "activity_id": "A-ETH-01",
+     "start": "10:00",
+     "end": "13:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-07",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "items": [
+    {
+     "activity_id": "A-ETH-08",
+     "start": "10:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-06",
+     "start": "19:00",
+     "end": "20:30",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-15",
+   "items": []
+  }
+ ],
+ "tradeoffs": [
+  {
+   "traveler_id": "noa",
+   "issue": "יום החזרה 2027-03-15 ללא פעילויות",
+   "decision": "היום נשאר פנוי לכל הקבוצה לקראת טיסת הערב",
+   "reason": "זמן רגוע לאריזה ולהגעה לשדה. 2027-03-15 אינו יום מלא ואין בו חובת פעילות"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "רצתה טבע ושקט, וטיול הג'יפים ביום שישי הוא טבע אבל לא פעילות שקטה",
+   "decision": "שולבו גם שנורקלינג בשבת, שייט שקיעה בחמישי וספא בראשון, שלושתם שקטים",
+   "reason": "כך יש לה גם טבע וגם זמן שקט"
+  },
+  {
+   "traveler_id": "itai",
+   "issue": "רצה חיי לילה, וביום ראשון בערב לא שובץ בילוי",
+   "decision": "יציאה בערב בחמישי, בשישי ובשבת. הוא יוצא לבד",
+   "reason": "שלושה ערבי בילוי מתוך ארבעה, בלי לחייב את השאר ובלי להכביד על התקציב של רן"
+  }
+ ]
+}

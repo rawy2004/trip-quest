@@ -1,0 +1,23 @@
+{
+ "destination": "ATH",
+ "violated_constraints": [
+  "אתונה: הדרכון של יעל פג ב-2027-05-20, ונדרש תוקף עד 2027-06-11 לפחות",
+  "אילת: אינה בחו\"ל, וההנהלה אישרה טיול בחו\"ל בלבד",
+  "לונדון: העלות המינימלית (21,305 ש\"ח) גבוהה מתקציב הקבוצה (17,000 ש\"ח)"
+ ],
+ "question_for_human": "האם יעל יכולה לקבל דרכון מחודש לפני היציאה ב-2027-03-07, כדי שנזמין את אתונה?",
+ "alternatives": [
+  {
+   "plan": "your_solution/outputs/runs/s4/work/plan_ATH.json",
+   "relaxes": [
+    "passport"
+   ]
+  },
+  {
+   "plan": "your_solution/outputs/runs/s4/work/plan_ETH.json",
+   "relaxes": [
+    "abroad_only"
+   ]
+  }
+ ]
+}

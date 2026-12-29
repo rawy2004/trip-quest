@@ -1,0 +1,432 @@
+{
+ "scenario_id": "s4",
+ "status": "infeasible",
+ "destination": "ATH",
+ "violated_constraints": [
+  "אתונה: הדרכון של יעל פג ב-2027-05-20, ונדרש תוקף עד 2027-06-11 לפחות",
+  "אילת: אינה בחו\"ל, וההנהלה אישרה טיול בחו\"ל בלבד",
+  "לונדון: העלות המינימלית (21,305 ש\"ח) גבוהה מתקציב הקבוצה (17,000 ש\"ח)"
+ ],
+ "question_for_human": "האם יעל יכולה לקבל דרכון מחודש לפני היציאה ב-2027-03-07, כדי שנזמין את אתונה?",
+ "alternatives": [
+  {
+   "status": "feasible",
+   "destination": "ATH",
+   "transport": [
+    {
+     "transport_id": "T-ATH-F1",
+     "date": "2027-03-07",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "transport_id": "T-ATH-R2",
+     "date": "2027-03-11",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ],
+   "lodging": [
+    {
+     "hotel_id": "H-ATH-2",
+     "check_in": "2027-03-07",
+     "check_out": "2027-03-11",
+     "rooms": [
+      {
+       "room_type": "single",
+       "traveler_ids": [
+        "noa"
+       ]
+      },
+      {
+       "room_type": "double",
+       "traveler_ids": [
+        "dana",
+        "yael"
+       ]
+      },
+      {
+       "room_type": "double",
+       "traveler_ids": [
+        "itai",
+        "ran"
+       ]
+      }
+     ]
+    }
+   ],
+   "days": [
+    {
+     "date": "2027-03-07",
+     "items": [
+      {
+       "activity_id": "A-ATH-10",
+       "start": "18:00",
+       "end": "19:30",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-03-08",
+     "items": [
+      {
+       "activity_id": "A-ATH-09",
+       "start": "10:00",
+       "end": "12:00",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-03-09",
+     "items": [
+      {
+       "activity_id": "A-ATH-02",
+       "start": "10:00",
+       "end": "12:00",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      },
+      {
+       "activity_id": "A-ATH-08",
+       "start": "20:30",
+       "end": "23:30",
+       "traveler_ids": [
+        "itai"
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-03-10",
+     "items": [
+      {
+       "activity_id": "A-ATH-04",
+       "start": "10:00",
+       "end": "12:00",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-03-11",
+     "items": [
+      {
+       "activity_id": "A-ATH-06",
+       "start": "12:00",
+       "end": "13:30",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      }
+     ]
+    }
+   ],
+   "documents": [],
+   "tradeoffs": [
+    {
+     "traveler_id": "noa",
+     "issue": "רצון לשקט: המלון היחיד באתונה שעומד במגבלת המדרגות של דנה, H-ATH-2, אינו שקט",
+     "decision": "נבחר H-ATH-2 ונועה מקבלת חדר יחיד",
+     "reason": "אין חלופה שקטה: אף אחד משלושת המלונות באתונה אינו שקט. ב-H-ATH-2 יש מעלית ו-3 מדרגות בלבד (המגבלה של דנה היא 10)."
+    },
+    {
+     "traveler_id": "noa",
+     "issue": "רצון לטבע: בסאוניון יש 34 מדרגות, מעל המגבלה של דנה",
+     "decision": "טבע לכל הקבוצה בהר ליקבטוס (רכבל) ב-2027-03-10",
+     "reason": "ליקבטוס הוא אתר טבע שקט עם 8 מדרגות בלבד"
+    },
+    {
+     "traveler_id": "noa",
+     "issue": "רצון לשקט: שתי הארוחות המשותפות אינן במקומות שקטים",
+     "decision": "נשארו ארוחת הגג וטברנת פלאקה, שאר הפעילויות של נועה שקטות",
+     "reason": "שתיהן מתאימות לצמחונים ולמגבלת המדרגות"
+    },
+    {
+     "traveler_id": "itai",
+     "issue": "רצון לחיי לילה",
+     "decision": "ערב אחד בברים בגזי ב-2027-03-09, לאיתי בלבד",
+     "reason": "ערב אחד עונה על הרצון ומשאיר מרווח בתקציב הקבוצתי"
+    },
+    {
+     "traveler_id": "dana",
+     "issue": "האקרופוליס (220 מדרגות), הסיור בפלאקה (14) וסאוניון (34) מעל 10 מדרגות",
+     "decision": "לא שובצו; במקום האקרופוליס שובץ מוזיאון האקרופוליס",
+     "reason": "מגבלת המדרגות היא אילוץ קשיח"
+    }
+   ],
+   "budget": {
+    "total": 16860,
+    "by_category": {
+     "transport": 6750,
+     "lodging": 6160,
+     "activities": 3325,
+     "documents": 0,
+     "local_transport": 625
+    }
+   },
+   "relaxes": [
+    "passport"
+   ]
+  },
+  {
+   "status": "feasible",
+   "destination": "ETH",
+   "transport": [
+    {
+     "transport_id": "T-ETH-F1",
+     "date": "2027-03-07",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "transport_id": "T-ETH-R2",
+     "date": "2027-03-11",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ],
+   "lodging": [
+    {
+     "hotel_id": "H-ETH-1",
+     "check_in": "2027-03-07",
+     "check_out": "2027-03-11",
+     "rooms": [
+      {
+       "room_type": "double",
+       "traveler_ids": [
+        "noa",
+        "dana"
+       ]
+      },
+      {
+       "room_type": "double",
+       "traveler_ids": [
+        "itai",
+        "ran"
+       ]
+      },
+      {
+       "room_type": "single",
+       "traveler_ids": [
+        "yael"
+       ]
+      }
+     ]
+    }
+   ],
+   "days": [
+    {
+     "date": "2027-03-07",
+     "items": [
+      {
+       "activity_id": "A-ETH-01",
+       "start": "10:00",
+       "end": "13:00",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      },
+      {
+       "activity_id": "A-ETH-07",
+       "start": "20:30",
+       "end": "23:30",
+       "traveler_ids": [
+        "itai"
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-03-08",
+     "items": [
+      {
+       "activity_id": "A-ETH-02",
+       "start": "08:00",
+       "end": "13:00",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-03-09",
+     "items": [
+      {
+       "activity_id": "A-ETH-08",
+       "start": "10:00",
+       "end": "12:00",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      },
+      {
+       "activity_id": "A-ETH-06",
+       "start": "19:00",
+       "end": "20:30",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-03-10",
+     "items": [
+      {
+       "activity_id": "A-ETH-04",
+       "start": "17:00",
+       "end": "19:00",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      },
+      {
+       "activity_id": "A-ETH-10",
+       "start": "21:00",
+       "end": "23:30",
+       "traveler_ids": [
+        "itai",
+        "dana",
+        "ran",
+        "yael"
+       ]
+      }
+     ]
+    },
+    {
+     "date": "2027-03-11",
+     "items": [
+      {
+       "activity_id": "A-ETH-01",
+       "start": "09:00",
+       "end": "12:00",
+       "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+       ]
+      }
+     ]
+    }
+   ],
+   "documents": [],
+   "tradeoffs": [
+    {
+     "traveler_id": "itai",
+     "issue": "רצון לחיי לילה",
+     "decision": "לינה במלון השקט H-ETH-1, רחוק מהטיילת, ולא ב-H-ETH-2",
+     "reason": "המלון השקט מתאים לרצון של נועה ונכנס בתקציב. H-ETH-2 היה חוסך 2000 ש\"ח לקבוצה, אך הוא רועש בערבים. אפשר לתת מענה לאיתי בפעילות ערב."
+    },
+    {
+     "traveler_id": "ran",
+     "issue": "תקרה אישית של 4500 ש\"ח",
+     "decision": "חדר זוגי (עם איתי) ולא יחיד",
+     "reason": "טיסות ולינה לרן: 2360 ש\"ח, ונשארים 2140 ש\"ח בתקרה לפעילויות."
+    },
+    {
+     "traveler_id": "itai",
+     "issue": "רצון לחיי לילה",
+     "decision": "בילוי לילי ב-2027-03-07 (מועדון) וב-2027-03-10 (ברים בטיילת), לא בכל ערב",
+     "reason": "מענה לרצון בתוך תקציב הפעילויות, גם כשהמלון רחוק מהטיילת."
+    },
+    {
+     "traveler_id": "noa",
+     "issue": "רצון לשקט וטבע",
+     "decision": "שנורקלינג, ספא ושייט שקיעה שקטים. טיול הג'יפים הוא טבע אך לא שקט. נועה לא משתתפת בבילויי הלילה",
+     "reason": "שילוב של טבע ושקט לאורך הטיול."
+    },
+    {
+     "traveler_id": "dana",
+     "issue": "מגבלה של 10 מדרגות",
+     "decision": "ללא המצפה התת-ימי (40 מדרגות)",
+     "reason": "אילוץ קשיח. כל הפעילויות שנבחרו עד 8 מדרגות."
+    }
+   ],
+   "budget": {
+    "total": 16580,
+    "by_category": {
+     "transport": 2800,
+     "lodging": 9600,
+     "activities": 4180,
+     "documents": 0,
+     "local_transport": 0
+    }
+   },
+   "relaxes": [
+    "abroad_only"
+   ]
+  }
+ ]
+}

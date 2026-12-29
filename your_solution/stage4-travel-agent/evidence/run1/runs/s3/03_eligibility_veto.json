@@ -1,0 +1,26 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "passport: yael 2027-05-20 < 2027-06-25"
+      ],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [
+    "ETH",
+    "LON"
+  ],
+  "notes": "Verdicts copied as returned by eligibility.py s3. not_ruled_out does not mean the destination is possible: group_lower_bound_ils only vetoes when it exceeds the group budget (30000 ILS), and it has not been checked against wishes or cost beyond that. ATH is ruled out on passport validity for yael. ranked is ordered by budget headroom (ETH lower bound 8800 vs LON 21305 against 30000 ILS). The scenario data has no per-destination attributes for quiet, nature or nightlife, so wishes (quiet, nature, nightlife) could not be scored against destinations and did not affect the order. LON has the document DOC-UK-ETA listed in the tool output, which is an extra requirement to check before booking. Personal lower bound for ran is 1640 ILS for ETH and 4165 ILS for LON, both under his 6000 ILS cap."
+}

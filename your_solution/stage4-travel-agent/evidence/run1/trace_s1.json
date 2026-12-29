@@ -1,0 +1,99 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "תכנון תרחיש s1: כשירות, לוגיסטיקה, פעילויות, ביקורת",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "דירוג יעדים: ETH, LON",
+  "round": 1,
+  "payload": "runs/s1/02_eligibility_propose.json",
+  "sha256": "76ae5fa768413cae"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-11",
+  "round": 1,
+  "payload": "runs/s1/03_eligibility_veto.json",
+  "sha256": "76ae5fa768413cae"
+ },
+ {
+  "step": 4,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "תחבורה, מלון וחדרים ל-ETH",
+  "round": 1,
+  "payload": "runs/s1/04_logistics_propose.json",
+  "sha256": "9a64e45a4ba480e1"
+ },
+ {
+  "step": 5,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "לוח יומי ל-ETH",
+  "round": 1,
+  "payload": "runs/s1/05_activities_propose.json",
+  "sha256": "6114eae2da6064c7"
+ },
+ {
+  "step": 6,
+  "agent": "auditor",
+  "action": "veto",
+  "summary": "ETH: אין מה לבדוק, קובץ התוכנית לא קיים (תקלה בהרכבה אצל סוכן הנסיעות, לא ממצא על התוכנית)",
+  "round": 1,
+  "payload": "runs/s1/06_auditor_veto.json",
+  "sha256": "c8d5997f8cb19446"
+ },
+ {
+  "step": 7,
+  "agent": "travel_agent",
+  "action": "revise",
+  "summary": "ETH: התוכנית הורכבה, נשלחת לביקורת חוזרת",
+  "round": 2,
+  "payload": "runs/s1/07_travel_agent_revise.json",
+  "sha256": "7cbafcf7cd56f120"
+ },
+ {
+  "step": 8,
+  "agent": "auditor",
+  "action": "veto",
+  "summary": "ETH: וטו ל-activities: tradeoffs[5].reason: היא המסעדה היחידה בנתונים שמסומנת כמתאימה לצמחונים",
+  "round": 2,
+  "payload": "runs/s1/08_auditor_veto.json",
+  "sha256": "97675895c8bbadf9"
+ },
+ {
+  "step": 9,
+  "agent": "activities",
+  "action": "revise",
+  "summary": "ETH: טענת הבלעדיות על המסעדה הוגבלה לאילת",
+  "round": 3,
+  "payload": "runs/s1/09_activities_revise.json",
+  "sha256": "25f42c40c271f27b"
+ },
+ {
+  "step": 10,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: התוכנית אושרה בביקורת",
+  "round": 3,
+  "payload": "runs/s1/10_auditor_approve.json",
+  "sha256": "1ece32ce46665633"
+ },
+ {
+  "step": 11,
+  "agent": "travel_agent",
+  "action": "approve",
+  "summary": "תוכנית סופית ל-ETH",
+  "round": 3,
+  "payload": "runs/s1/11_travel_agent_approve.json",
+  "sha256": "b0ca4351edd9a7a0"
+ }
+]

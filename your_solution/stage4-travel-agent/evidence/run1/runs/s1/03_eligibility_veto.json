@@ -1,0 +1,26 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "passport: yael 2027-05-20 < 2027-06-11"
+      ],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [
+    "ETH",
+    "LON"
+  ],
+  "notes": "ATH is ruled out only by the passport rule: yael's passport expires 2027-05-20, before the required date 2027-06-11, as computed by the tool. ETH and LON are not ruled out. not_ruled_out does not mean a destination is feasible; it only means the hard lower bounds did not exclude it. Group lower bounds (ETH 8800, LON 21305) are both below the group budget of 38000 ILS. ran's personal lower bound is 1640 for ETH and 4165 for LON, both under his personal cap of 8000. LON requires document DOC-UK-ETA, a document requirement to handle, not a ruling-out. Ranking: ETH first (lower group cost, more budget headroom, no document requirement); LON second (higher cost, requires DOC-UK-ETA). The wishes (quiet, nature, nightlife) were not scored against destination attributes because the eligibility tool output contains no destination attribute data; the ranking is based on budget and document requirements only."
+}

@@ -1,0 +1,29 @@
+{
+ "days": [
+  {"date": "2027-03-21", "items": [
+   {"activity_id": "A-ETH-06", "start": "19:00", "end": "20:30", "traveler_ids": ["noa","dana","itai","ran","yael"]}
+  ]},
+  {"date": "2027-03-22", "items": [
+   {"activity_id": "A-ETH-01", "start": "09:00", "end": "12:00", "traveler_ids": ["noa","dana","itai","ran","yael"]},
+   {"activity_id": "A-ETH-06", "start": "13:00", "end": "14:30", "traveler_ids": ["noa","dana","itai","ran","yael"]},
+   {"activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai"]}
+  ]},
+  {"date": "2027-03-23", "items": [
+   {"activity_id": "A-ETH-02", "start": "08:00", "end": "13:00", "traveler_ids": ["noa","dana","itai","ran","yael"]},
+   {"activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai"]}
+  ]},
+  {"date": "2027-03-24", "items": [
+   {"activity_id": "A-ETH-08", "start": "10:00", "end": "12:00", "traveler_ids": ["noa","dana","itai","ran","yael"]},
+   {"activity_id": "A-ETH-04", "start": "17:00", "end": "19:00", "traveler_ids": ["noa","dana","itai","ran","yael"]}
+  ]},
+  {"date": "2027-03-25", "items": [
+   {"activity_id": "A-ETH-06", "start": "12:00", "end": "13:30", "traveler_ids": ["noa","dana","itai","ran","yael"]}
+  ]}
+ ],
+ "tradeoffs": [
+  {"traveler_id": "noa", "issue": "רצון לשקט מול טבע: טיול הג'יפים (2027-03-23) אינו מסומן כשקט", "decision": "שולב טיול הג'יפים, לצד שנורקלינג, ספא ושייט שקיעה שמסומנים כשקטים", "reason": "זו פעילות טבע, ומתאימה גם לדנה (2 מדרגות)"},
+  {"traveler_id": "itai", "issue": "חיי לילה מול קבוצה שלא ביקשה אותם", "decision": "איתי יוצא לבד בערבים 2027-03-22 ו-2027-03-23", "reason": "עונה על הרצון בלי לחייב את האחרים בתשלום"},
+  {"traveler_id": "dana", "issue": "המצפה התת-ימי כולל 40 מדרגות", "decision": "לא שובץ", "reason": "מעל המגבלה של 10 מדרגות"},
+  {"traveler_id": "itai", "issue": "מסעדות הדגים והבשרים אינן מתאימות לצמחונים", "decision": "כל הארוחות בלוח במסעדה הצמחונית \"הפרדס\"", "reason": "צמחונות היא אילוץ קשיח; המחיר הוא חזרה על אותה מסעדה"}
+ ]
+}

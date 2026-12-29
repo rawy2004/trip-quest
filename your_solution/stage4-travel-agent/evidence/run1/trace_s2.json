@@ -1,0 +1,90 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "תכנון תרחיש s2: כשירות, לוגיסטיקה, פעילויות, ביקורת",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "דירוג יעדים: ETH",
+  "round": 1,
+  "payload": "runs/s2/02_eligibility_propose.json",
+  "sha256": "bfec9d27cf564d7d"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-15",
+  "round": 1,
+  "payload": "runs/s2/03_eligibility_veto.json",
+  "sha256": "bfec9d27cf564d7d"
+ },
+ {
+  "step": 4,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "LON נפסל: budget: lower bound 21305 > 17500; personal budget: ran lower bound 4165.0 > 3200",
+  "round": 1,
+  "payload": "runs/s2/04_eligibility_veto.json",
+  "sha256": "bfec9d27cf564d7d"
+ },
+ {
+  "step": 5,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "תחבורה, מלון וחדרים ל-ETH",
+  "round": 1,
+  "payload": "runs/s2/05_logistics_propose.json",
+  "sha256": "4d73207eed95ec63"
+ },
+ {
+  "step": 6,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "לוח יומי ל-ETH",
+  "round": 1,
+  "payload": "runs/s2/06_activities_propose.json",
+  "sha256": "a4f8706ced0c7829"
+ },
+ {
+  "step": 7,
+  "agent": "auditor",
+  "action": "veto",
+  "summary": "ETH: אין מה לבדוק, קובץ התוכנית לא קיים (תקלה בהרכבה אצל סוכן הנסיעות, לא ממצא על התוכנית)",
+  "round": 1,
+  "payload": "runs/s2/07_auditor_veto.json",
+  "sha256": "bb5ca0cfd95a8f59"
+ },
+ {
+  "step": 8,
+  "agent": "travel_agent",
+  "action": "revise",
+  "summary": "ETH: התוכנית הורכבה, נשלחת לביקורת חוזרת",
+  "round": 2,
+  "payload": "runs/s2/08_travel_agent_revise.json",
+  "sha256": "04693fa191b91301"
+ },
+ {
+  "step": 9,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: התוכנית אושרה בביקורת",
+  "round": 2,
+  "payload": "runs/s2/09_auditor_approve.json",
+  "sha256": "3df14a6e17e9a30a"
+ },
+ {
+  "step": 10,
+  "agent": "travel_agent",
+  "action": "approve",
+  "summary": "תוכנית סופית ל-ETH",
+  "round": 2,
+  "payload": "runs/s2/10_travel_agent_approve.json",
+  "sha256": "04693fa191b91301"
+ }
+]

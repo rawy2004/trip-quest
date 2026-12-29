@@ -1,0 +1,15 @@
+{
+ "verdict": "veto",
+ "target": null,
+ "problems": [
+  {
+   "field": "plan_file",
+   "quote": "your_solution/outputs/runs/s4/work/plan_ATH.json",
+   "why": "The plan file does not exist, so no audit was performed. This veto is not a finding about the plan's content.",
+   "fix": "Write plan_ATH.json, then run the audit again."
+  }
+ ],
+ "warnings": [
+  "tmp_plan_ATH.json exists in the work folder but was not audited, because it is not the file named in the task."
+ ]
+}

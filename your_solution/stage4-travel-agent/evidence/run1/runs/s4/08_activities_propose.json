@@ -1,0 +1,18 @@
+{
+ "days": [
+  {"date": "2027-03-07", "items": [{"activity_id": "A-ATH-10", "start": "18:00", "end": "19:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}]},
+  {"date": "2027-03-08", "items": [{"activity_id": "A-ATH-09", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}]},
+  {"date": "2027-03-09", "items": [
+    {"activity_id": "A-ATH-02", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+    {"activity_id": "A-ATH-08", "start": "20:30", "end": "23:30", "traveler_ids": ["itai"]}
+  ]},
+  {"date": "2027-03-10", "items": [{"activity_id": "A-ATH-04", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}]},
+  {"date": "2027-03-11", "items": [{"activity_id": "A-ATH-06", "start": "12:00", "end": "13:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}]}
+ ],
+ "tradeoffs": [
+  {"traveler_id": "noa", "issue": "רצון לטבע: בסאוניון יש 34 מדרגות, מעל המגבלה של דנה", "decision": "טבע לכל הקבוצה בהר ליקבטוס (רכבל) ב-2027-03-10", "reason": "ליקבטוס הוא אתר טבע שקט עם 8 מדרגות בלבד"},
+  {"traveler_id": "noa", "issue": "רצון לשקט: שתי הארוחות המשותפות אינן במקומות שקטים", "decision": "נשארו ארוחת הגג וטברנת פלאקה, שאר הפעילויות של נועה שקטות", "reason": "שתיהן מתאימות לצמחונים ולמגבלת המדרגות"},
+  {"traveler_id": "itai", "issue": "רצון לחיי לילה", "decision": "ערב אחד בברים בגזי ב-2027-03-09, לאיתי בלבד", "reason": "ערב אחד עונה על הרצון ומשאיר מרווח בתקציב הקבוצתי"},
+  {"traveler_id": "dana", "issue": "האקרופוליס (220 מדרגות), הסיור בפלאקה (14) וסאוניון (34) מעל 10 מדרגות", "decision": "לא שובצו; במקום האקרופוליס שובץ מוזיאון האקרופוליס", "reason": "מגבלת המדרגות היא אילוץ קשיח"}
+ ]
+}

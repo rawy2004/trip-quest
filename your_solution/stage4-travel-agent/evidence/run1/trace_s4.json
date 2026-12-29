@@ -1,0 +1,171 @@
+[
+ {
+  "step": 1,
+  "agent": "travel_agent",
+  "action": "propose",
+  "summary": "תכנון תרחיש s4: כשירות, לוגיסטיקה, פעילויות, ביקורת",
+  "round": 1
+ },
+ {
+  "step": 2,
+  "agent": "eligibility",
+  "action": "propose",
+  "summary": "דירוג יעדים: אין יעד שלא נפסל",
+  "round": 1,
+  "payload": "runs/s4/02_eligibility_propose.json",
+  "sha256": "b8c71c679c239853"
+ },
+ {
+  "step": 3,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ETH נפסל: abroad_only",
+  "round": 1,
+  "payload": "runs/s4/03_eligibility_veto.json",
+  "sha256": "b8c71c679c239853"
+ },
+ {
+  "step": 4,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "ATH נפסל: passport: yael 2027-05-20 < 2027-06-11",
+  "round": 1,
+  "payload": "runs/s4/04_eligibility_veto.json",
+  "sha256": "b8c71c679c239853"
+ },
+ {
+  "step": 5,
+  "agent": "eligibility",
+  "action": "veto",
+  "summary": "LON נפסל: budget: lower bound 21305 > 17000",
+  "round": 1,
+  "payload": "runs/s4/05_eligibility_veto.json",
+  "sha256": "b8c71c679c239853"
+ },
+ {
+  "step": 6,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "תחבורה, מלון וחדרים ל-ATH",
+  "round": 1,
+  "payload": "runs/s4/06_logistics_propose.json",
+  "sha256": "97316711088543f6"
+ },
+ {
+  "step": 7,
+  "agent": "logistics",
+  "action": "propose",
+  "summary": "תחבורה, מלון וחדרים ל-ETH",
+  "round": 1,
+  "payload": "runs/s4/07_logistics_propose.json",
+  "sha256": "41444c713d6b036f"
+ },
+ {
+  "step": 8,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "לוח יומי ל-ATH",
+  "round": 1,
+  "payload": "runs/s4/08_activities_propose.json",
+  "sha256": "39a541ffb0bda4c3"
+ },
+ {
+  "step": 9,
+  "agent": "auditor",
+  "action": "veto",
+  "summary": "ATH: אין מה לבדוק, קובץ התוכנית לא קיים (תקלה בהרכבה אצל סוכן הנסיעות, לא ממצא על התוכנית)",
+  "round": 1,
+  "payload": "runs/s4/09_auditor_veto.json",
+  "sha256": "a2eba89ed9c59c8f"
+ },
+ {
+  "step": 10,
+  "agent": "travel_agent",
+  "action": "revise",
+  "summary": "ATH: התוכנית הורכבה, נשלחת לביקורת חוזרת",
+  "round": 2,
+  "payload": "runs/s4/10_travel_agent_revise.json",
+  "sha256": "1432297ea1ebe583"
+ },
+ {
+  "step": 11,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "לוח יומי ל-ETH",
+  "round": 1,
+  "payload": "runs/s4/11_activities_propose.json",
+  "sha256": "8fc07c98d51907f1"
+ },
+ {
+  "step": 12,
+  "agent": "auditor",
+  "action": "veto",
+  "summary": "ETH: אין מה לבדוק, קובץ התוכנית לא קיים (תקלה בהרכבה אצל סוכן הנסיעות, לא ממצא על התוכנית)",
+  "round": 1,
+  "payload": "runs/s4/12_auditor_veto.json",
+  "sha256": "667f3b43f6ad5808"
+ },
+ {
+  "step": 13,
+  "agent": "travel_agent",
+  "action": "revise",
+  "summary": "ETH: התוכנית הורכבה, נשלחת לביקורת חוזרת",
+  "round": 2,
+  "payload": "runs/s4/13_travel_agent_revise.json",
+  "sha256": "686c7017fbd107a7"
+ },
+ {
+  "step": 14,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ETH: התוכנית אושרה בביקורת",
+  "round": 2,
+  "payload": "runs/s4/14_auditor_approve.json",
+  "sha256": "46a9ccc7b5b190ec"
+ },
+ {
+  "step": 15,
+  "agent": "auditor",
+  "action": "veto",
+  "summary": "ATH: וטו ל-logistics: tradeoffs[0].issue: רצון לשקט: המלון היחיד בנתונים לאתונה אינו שקט",
+  "round": 2,
+  "payload": "runs/s4/15_auditor_veto.json",
+  "sha256": "52c9664078a103b7"
+ },
+ {
+  "step": 16,
+  "agent": "logistics",
+  "action": "revise",
+  "summary": "ATH: טענת הבלעדיות על המלון הוגבלה למגבלת המדרגות של דנה",
+  "round": 3,
+  "payload": "runs/s4/16_logistics_revise.json",
+  "sha256": "49f7926e823ddb80"
+ },
+ {
+  "step": 17,
+  "agent": "activities",
+  "action": "propose",
+  "summary": "ATH: הפעילויות נבדקו מחדש מול הלוגיסטיקה המתוקנת, ללא שינוי",
+  "round": 3,
+  "payload": "runs/s4/17_activities_propose.json",
+  "sha256": "39a541ffb0bda4c3"
+ },
+ {
+  "step": 18,
+  "agent": "auditor",
+  "action": "approve",
+  "summary": "ATH: התוכנית אושרה בביקורת",
+  "round": 3,
+  "payload": "runs/s4/18_auditor_approve.json",
+  "sha256": "2c2e25aef13d738d"
+ },
+ {
+  "step": 19,
+  "agent": "travel_agent",
+  "action": "escalate",
+  "summary": "אין תוכנית שעומדת בכל האילוצים: שתי חלופות ושאלה לנועה",
+  "round": 3,
+  "payload": "runs/s4/19_travel_agent_escalate.json",
+  "sha256": "8e16e7f5f4f3461d"
+ }
+]
