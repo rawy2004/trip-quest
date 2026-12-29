@@ -1,0 +1,8 @@
+{
+ "scenario_id": "s2",
+ "destination": "ETH",
+ "candidate_hotel_ids": [
+  "H-ETH-1",
+  "H-ETH-2"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "destinations": {
+    "ETH": {
+      "verdict": "not_ruled_out",
+      "reasons": [],
+      "group_lower_bound_ils": 8800
+    },
+    "ATH": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "passport: yael 2027-05-20 < 2027-06-15"
+      ],
+      "group_lower_bound_ils": 13285
+    },
+    "LON": {
+      "verdict": "ruled_out",
+      "reasons": [
+        "budget: lower bound 21305 > 17500",
+        "personal budget: ran lower bound 4165.0 > 3200"
+      ],
+      "group_lower_bound_ils": 21305
+    }
+  },
+  "ranked": [
+    "ETH"
+  ],
+  "notes": "ההכרעה מבוססת על הרצת eligibility.py עבור s2 בלבד. ETH הוא היחיד שלא נפסל; ATH נפסל בגלל תוקף דרכון של yael (2027-05-20 לפני 2027-06-15), ו-LON נפסל בגלל חסם תקציב קבוצתי (21305 > 17500) וחסם תקציב אישי של ran (4165 > 3200). ל-LON מופיע גם מסמך נדרש DOC-UK-ETA, אך הוא לא נכלל בסיבות הפסילה. not_ruled_out אינו אומר שהיעד אפשרי: חסם תחתון רק פוסל, ולא מאשר שהתקציב מספיק בפועל. הדירוג מתייחס רק ליעדים שלא נפסלו, ובנתוני הקלט הזמינים לא נמצאה השוואה נוספת להתאמה לרצונות (שקט, טבע, חיי לילה), לכן ETH הוא הבחירה היחידה ברשימה."
+}

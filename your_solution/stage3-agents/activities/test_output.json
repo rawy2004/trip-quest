@@ -1,0 +1,109 @@
+{
+ "days": [
+  {
+   "date": "2027-03-11",
+   "items": []
+  },
+  {
+   "date": "2027-03-12",
+   "items": [
+    {
+     "activity_id": "A-ETH-04",
+     "start": "17:00",
+     "end": "19:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-07",
+     "start": "20:30",
+     "end": "23:30",
+     "traveler_ids": [
+      "itai"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "items": [
+    {
+     "activity_id": "A-ETH-01",
+     "start": "09:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "items": [
+    {
+     "activity_id": "A-ETH-08",
+     "start": "10:00",
+     "end": "12:00",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    },
+    {
+     "activity_id": "A-ETH-06",
+     "start": "13:00",
+     "end": "14:30",
+     "traveler_ids": [
+      "noa",
+      "dana",
+      "itai",
+      "ran",
+      "yael"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-03-15",
+   "items": []
+  }
+ ],
+ "tradeoffs": [
+  {
+   "traveler_id": "noa",
+   "issue": "אין פעילויות ביום ההגעה 2027-03-11",
+   "decision": "היום נשאר פנוי",
+   "reason": "יום הגעה, לא מתוכננות בו פעילויות"
+  },
+  {
+   "traveler_id": "noa",
+   "issue": "אין פעילויות ביום החזרה 2027-03-15",
+   "decision": "היום נשאר פנוי",
+   "reason": "יום חזרה, לא מתוכננות בו פעילויות"
+  },
+  {
+   "traveler_id": "itai",
+   "issue": "חיי לילה לא בכל ערב",
+   "decision": "ערב אחד בבר ומועדון אלמוג ב-2027-03-12",
+   "reason": "חיסכון בתקציב; הבילוי בלילה הוא לאיתי בלבד"
+  },
+  {
+   "traveler_id": "dana",
+   "issue": "המצפה התת-ימי כולל 40 מדרגות",
+   "decision": "לא שובץ",
+   "reason": "מגבלה קשיחה של 10 מדרגות"
+  }
+ ]
+}
